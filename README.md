@@ -6,7 +6,7 @@ A free guitar amp sim for metalcore and deathcore, from clean to very high gain.
 
 | Windows | Mac (Apple chip and Intel) |
 |---|---|
-| [Download .exe](https://github.com/paullawfordgh/drebinti-driver-download/releases/latest/download/DrebintiDriver-Setup.exe) | [Download .pkg](https://github.com/paullawfordgh/drebinti-driver-download/releases/latest/download/DrebintiDriver-Mac.pkg) |
+| [Download .exe](https://github.com/paullawfordgh/drebinti-driver-download/raw/main/downloads/DrebintiDriver-Setup.exe) | [Download .pkg](https://github.com/paullawfordgh/drebinti-driver-download/raw/main/downloads/DrebintiDriver-Mac.pkg) |
 
 ## Features
 - Noise gate, plus a hiss and hum remover
